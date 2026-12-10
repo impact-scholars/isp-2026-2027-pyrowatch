@@ -10,21 +10,46 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-pyrowatch
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+     - name: 
+         given: Cristiar 
+         family: Samosir
+       orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
+       email: 
+       corresponding: true
   #     roles:
   #       - conceptualization
   #       - writing - original draft
+
+    - name:
+        given: Maryam 
+        family: Farhan
+      orcid: 0000-0000-0000-0000
+  # affiliations:
+  # -
+
+    - name:
+        given: Agastyaa
+        family: Kala
+      orcid: 0000-0000-0000-0000
+
+    - name:
+        given: Nitha Fathima
+        family: Nazir
+      orcid: 0009-0004-6001-1518
+
+    - name:
+        given: Agnessa 
+        family: Karapetian
+      orcid: 0000-0000-0000-0000
+
+     
   # keywords:
   #   - keyword one
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+  
   bibliography:
     - bib.bib
   options:
